@@ -1,0 +1,49 @@
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+    padding: 50px;
+    margin: 0;
+}
+
+.simple-form {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 300px;
+    /* Pushes the whole form to the left */
+    margin-left: 0;
+}
+
+/* This container ensures the label and input stack perfectly */
+.field-group {
+    margin-bottom: 15px;
+    display: block;
+    width: 100%;
+}
+
+label {
+    display: block;
+    /* Forces Label to be on its own line */
+    margin-bottom: 5px;
+    font-size: 14px;
+    text-align: left;
+}
+
+input,
+textarea {
+    display: block;
+    /* Forces Input to be on its own line */
+    width: 100%;
+    /* Makes all boxes the exact same width */
+    padding: 8px;
+    box-sizing: border-box;
+    /* Keeps the 100% width from breaking */
+    border: 1px solid #aaa;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
